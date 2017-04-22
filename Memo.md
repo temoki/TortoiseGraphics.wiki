@@ -8,7 +8,7 @@ pod lib lint --verbose TortoiseGraphics.podspec
 pod spec lint --verbose TortoiseGraphics.podspec
 
 # publication
-pod push trunk --verbose TortoiseGraphics.podspec
+pod trunk push --verbose TortoiseGraphics.podspec
 ```
 
 ### referemces
