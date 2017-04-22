@@ -11,6 +11,6 @@ pod spec lint --verbose TortoiseGraphics.podspec
 pod trunk push --verbose TortoiseGraphics.podspec
 ```
 
-### referemces
+### references
 
 * http://qiita.com/taji-taji/items/e23373f9b8124de728a2
