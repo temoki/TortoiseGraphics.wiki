@@ -11,6 +11,13 @@ pod spec lint --verbose TortoiseGraphics.podspec
 pod trunk push --verbose TortoiseGraphics.podspec
 ```
 
-### references
+### On error
+
+If following error is occurred, execute `pod trunk register {email address}`.
+```
+[!] Authentication token is invalid or unverified. Either verify it with the email that was sent or register a new session.
+```
+
+### References
 
 * http://qiita.com/taji-taji/items/e23373f9b8124de728a2
